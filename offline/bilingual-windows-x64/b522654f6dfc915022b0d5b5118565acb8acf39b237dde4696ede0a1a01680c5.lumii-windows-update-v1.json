@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "contract": "lumii.windows.update-channel",
+  "channel": "stable",
+  "releaseLine": "1.2",
+  "productProfile": "developer-platform",
+  "productVersion": "1.2.10",
+  "displayVersion": "LUMII_V1.2.10",
+  "releaseDate": "2026-11-29",
+  "runtimeVersion": "1.2.10",
+  "edition": "bilingual",
+  "platform": "windows",
+  "architecture": "x64",
+  "installer": {
+    "url": "https://tradeos.digitalrobotics.io/releases/lumii/windows/x64/1.2/lumii-bilingual-windows-x64-setup-1.2.10.exe",
+    "fileName": "lumii-bilingual-windows-x64-setup-1.2.10.exe",
+    "sha256": "43c8245847f23e1f25576a5c6ffb7f34a8a0638a1fcef43ebb437f9929add70a",
+    "size": 11948124
+  },
+  "bootstrapManifest": {
+    "url": "https://tradeos.digitalrobotics.io/releases/lumii/windows/x64/1.2/runtime-bootstrap-manifest-1.2.10.json",
+    "fileName": "runtime-bootstrap-manifest-1.2.10.json",
+    "schemaVersion": 5
+  },
+  "layers": {
+    "bootstrap": {
+      "version": "1.2.10",
+      "sha256": "43c8245847f23e1f25576a5c6ffb7f34a8a0638a1fcef43ebb437f9929add70a"
+    },
+    "foundation": {
+      "compatibilityUrl": "https://tradeos.digitalrobotics.io/releases/lumii/windows/x64/1.2/lumii-windows-compatibility-4b605f03ed72886f78d36450bdd2105d371a155f4d0ab0d887f2fa72e9cbd48d.json",
+      "revision": 11
+    },
+    "core": {
+      "runtimeId": "31ad143ff3cbc81976cb291def308406070bc08b393f3fa74ac9d823723e8706",
+      "sha256": "31ad143ff3cbc81976cb291def308406070bc08b393f3fa74ac9d823723e8706",
+      "size": 617308409
+    },
+    "resources": {
+      "resourceId": "8a0b60be8bbd9129f9be226136a38865f35ddb37a397c5e3f2d3960d3cabef06",
+      "sha256": "8a0b60be8bbd9129f9be226136a38865f35ddb37a397c5e3f2d3960d3cabef06",
+      "size": 354494611
+    },
+    "activation": {
+      "version": "1.2.10"
+    }
+  }
+}
