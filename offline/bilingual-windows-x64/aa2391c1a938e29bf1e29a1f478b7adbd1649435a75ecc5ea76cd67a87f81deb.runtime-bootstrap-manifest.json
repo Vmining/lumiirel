@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 5,
+  "releaseVersion": "1.2.14",
+  "edition": "bilingual",
+  "architecture": "x64",
+  "managedApplications": [
+    {
+      "applicationId": "kbrain",
+      "publisherId": "zera-ai-os",
+      "payloadId": "engine",
+      "releaseId": "kbrain-library-0.1.0.dev0-v4-review-fixes-20261001",
+      "version": "0.1.0.dev0",
+      "archive": {
+        "url": "https://tradeos.digitalrobotics.io/releases/lumii/windows/x64/1.2/kbrain-library-windows-x64-ec6464c397b4c410.zip",
+        "fileName": "kbrain-library-windows-x64-ec6464c397b4c410.zip",
+        "sha256": "ec6464c397b4c4106392d66092dedc23b36bcf76dadafd43c379e1ad52527fff",
+        "size": 26530496,
+        "parts": [
+          {
+            "url": "https://tradeos.digitalrobotics.io/releases/lumii/windows/x64/1.2/kbrain-library-windows-x64-ec6464c397b4c410.zip.part80m0001",
+            "fileName": "kbrain-library-windows-x64-ec6464c397b4c410.zip.part80m0001",
+            "sha256": "ec6464c397b4c4106392d66092dedc23b36bcf76dadafd43c379e1ad52527fff",
+            "size": 26530496
+          }
+        ]
+      },
+      "manifestSha256": "71d55d2c31d57e10c64f2e238b134ff11af85dceb32502555fe2ff656062ad72",
+      "manifestSchema": "kbrain.engine.local-artifact.v2",
+      "entrypoint": "kbrain-engine.exe",
+      "arguments": [
+        "--parse-worker"
+      ],
+      "protocolVersion": 4,
+      "bootstrapVersion": 2
+    }
+  ],
+  "runtimeId": "92e6fd3724ded27485105207032a9e5675066e7ecad7b62c16df2cb638819a93",
+  "core": {
+    "url": null,
+    "fileName": "lumii-runtime-core-bilingual-windows-x64-92e6fd3724ded274.zip",
+    "sha256": "92e6fd3724ded27485105207032a9e5675066e7ecad7b62c16df2cb638819a93",
+    "size": 617717296,
+    "parts": [
+      {
+        "url": "https://tradeos.digitalrobotics.io/releases/lumii/windows/x64/1.2/lumii-runtime-core-bilingual-windows-x64-92e6fd3724ded274.zip.part80m0001",
+        "fileName": "lumii-runtime-core-bilingual-windows-x64-92e6fd3724ded274.zip.part80m0001",
+        "sha256": "ee61ecde3afaf690f41e6bdef154b962b11db2d8263cfce6f4a894ec597fd8e5",
+        "size": 83886080
+      },
+      {
+        "url": "https://tradeos.digitalrobotics.io/releases/lumii/windows/x64/1.2/lumii-runtime-core-bilingual-windows-x64-92e6fd3724ded274.zip.part80m0002",
+        "fileName": "lumii-runtime-core-bilingual-windows-x64-92e6fd3724ded274.zip.part80m0002",
+        "sha256": "239b4549a1c3246510f1467570d6399a532b1dfed62c1784ca686d5a3b6ba023",
+        "size": 83886080
+      },
+      {
+        "url": "https://tradeos.digitalrobotics.io/releases/lumii/windows/x64/1.2/lumii-runtime-core-bilingual-windows-x64-92e6fd3724ded274.zip.part80m0003",
+        "fileName": "lumii-runtime-core-bilingual-windows-x64-92e6fd3724ded274.zip.part80m0003",
+        "sha256": "c5babe0ebbad3e734e1bbf5c7f5768a12b5826de9f546ba0b4cba867d6ceb13e",
+        "size": 83886080
+      },
+      {
+        "url": "https://tradeos.digitalrobotics.io/releases/lumii/windows/x64/1.2/lumii-runtime-core-bilingual-windows-x64-92e6fd3724ded274.zip.part80m0004",
+        "fileName": "lumii-runtime-core-bilingual-windows-x64-92e6fd3724ded274.zip.part80m0004",
+        "sha256": "c978cba3014430cd591131d1d2e22a8196e9a0a44c8b66dbbd7572da289eb608",
+        "size": 83886080
+      },
+      {
+        "url": "https://tradeos.digitalrobotics.io/releases/lumii/windows/x64/1.2/lumii-runtime-core-bilingual-windows-x64-92e6fd3724ded274.zip.part80m0005",
+        "fileName": "lumii-runtime-core-bilingual-windows-x64-92e6fd3724ded274.zip.part80m0005",
+        "sha256": "0dac9d3e30804f62f14d587034f6ca049241f5332da11ee4abe75905b2a34487",
+        "size": 83886080
+      },
+      {
+        "url": "https://tradeos.digitalrobotics.io/releases/lumii/windows/x64/1.2/lumii-runtime-core-bilingual-windows-x64-92e6fd3724ded274.zip.part80m0006",
+        "fileName": "lumii-runtime-core-bilingual-windows-x64-92e6fd3724ded274.zip.part80m0006",
+        "sha256": "e7ac9acddb54380aed4248dea7f0b9dd77100ec767b7a2e1bd9c3b946e1fb14d",
+        "size": 83886080
+      },
+      {
+        "url": "https://tradeos.digitalrobotics.io/releases/lumii/windows/x64/1.2/lumii-runtime-core-bilingual-windows-x64-92e6fd3724ded274.zip.part80m0007",
+        "fileName": "lumii-runtime-core-bilingual-windows-x64-92e6fd3724ded274.zip.part80m0007",
+        "sha256": "c241b476260fd94769c90456cbb1e3583ab3d66b4da74bf42d4aaa3c8668ae55",
+        "size": 83886080
+      },
+      {
+        "url": "https://tradeos.digitalrobotics.io/releases/lumii/windows/x64/1.2/lumii-runtime-core-bilingual-windows-x64-92e6fd3724ded274.zip.part80m0008",
+        "fileName": "lumii-runtime-core-bilingual-windows-x64-92e6fd3724ded274.zip.part80m0008",
+        "sha256": "559ad0070ef74cce235776e2e05932efc8cca06cae2c0ea627a759d975ef1f7f",
+        "size": 30514736
+      }
+    ]
+  },
+  "resources": {
+    "url": null,
+    "fileName": "lumii-resources-bilingual-windows-x64-5cb49dfecfbd5730.zip",
+    "sha256": "5cb49dfecfbd5730efd7aa2b8a6425b7c588254a5446562bc401cfc1a2e30837",
+    "size": 352108030,
+    "parts": [
+      {
+        "url": "https://tradeos.digitalrobotics.io/releases/lumii/windows/x64/1.2/lumii-resources-bilingual-windows-x64-5cb49dfecfbd5730.zip.part80m0001",
+        "fileName": "lumii-resources-bilingual-windows-x64-5cb49dfecfbd5730.zip.part80m0001",
+        "sha256": "c664688045fc356c5d98698a7ca98322e2107b1a5f04d78b45be9616db4df2ef",
+        "size": 83886080
+      },
+      {
+        "url": "https://tradeos.digitalrobotics.io/releases/lumii/windows/x64/1.2/lumii-resources-bilingual-windows-x64-5cb49dfecfbd5730.zip.part80m0002",
+        "fileName": "lumii-resources-bilingual-windows-x64-5cb49dfecfbd5730.zip.part80m0002",
+        "sha256": "bdef95208ae8024210dfe5edda1fba543d985cd95e5515bdee065ae9fb15f0ac",
+        "size": 83886080
+      },
+      {
+        "url": "https://tradeos.digitalrobotics.io/releases/lumii/windows/x64/1.2/lumii-resources-bilingual-windows-x64-5cb49dfecfbd5730.zip.part80m0003",
+        "fileName": "lumii-resources-bilingual-windows-x64-5cb49dfecfbd5730.zip.part80m0003",
+        "sha256": "f24506ae2e9ff0d484b8b16b4e588f4f6941c39cdb4b351f253dd92f17bf275a",
+        "size": 83886080
+      },
+      {
+        "url": "https://tradeos.digitalrobotics.io/releases/lumii/windows/x64/1.2/lumii-resources-bilingual-windows-x64-5cb49dfecfbd5730.zip.part80m0004",
+        "fileName": "lumii-resources-bilingual-windows-x64-5cb49dfecfbd5730.zip.part80m0004",
+        "sha256": "dab6f843c50813bff52c435c70f407a6c7cac3018ca627fc4350fa81f3edb2ee",
+        "size": 83886080
+      },
+      {
+        "url": "https://tradeos.digitalrobotics.io/releases/lumii/windows/x64/1.2/lumii-resources-bilingual-windows-x64-5cb49dfecfbd5730.zip.part80m0005",
+        "fileName": "lumii-resources-bilingual-windows-x64-5cb49dfecfbd5730.zip.part80m0005",
+        "sha256": "fd780b1603190b181b70b81208ce437870d448f3e308e101586965cb38bc8459",
+        "size": 16563710
+      }
+    ]
+  },
+  "componentCatalog": {
+    "url": "https://tradeos.digitalrobotics.io/releases/lumii/windows/x64/1.2/lumii-component-catalog-v2-bilingual.json",
+    "fileName": "lumii-component-catalog.json",
+    "sha256": "f344134fc403cc8db8da4e65041642766bb8273509439b26e64a0160ea960ef5",
+    "size": 930
+  },
+  "providerCatalog": {
+    "url": "https://tradeos.digitalrobotics.io/releases/lumii/windows/x64/1.2/lumii-resource-provider-b03e5c01f94e7aecb473804af2150a00587824c9806b9b51de580c994c4f760c.json",
+    "fileName": "lumii-resource-provider-b03e5c01f94e7aecb473804af2150a00587824c9806b9b51de580c994c4f760c.json",
+    "revision": 11
+  },
+  "compatibility": {
+    "url": "https://tradeos.digitalrobotics.io/releases/lumii/windows/x64/1.2/lumii-windows-compatibility-4b605f03ed72886f78d36450bdd2105d371a155f4d0ab0d887f2fa72e9cbd48d.json",
+    "fileName": "lumii-windows-compatibility-4b605f03ed72886f78d36450bdd2105d371a155f4d0ab0d887f2fa72e9cbd48d.json"
+  }
+}
